@@ -95,7 +95,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/tqvt6k6i1lfpaa7a1erot/Ghost-in-the-Mirror-Version-2-Mastered-MP3.mp3?rlkey=3ixn0y0xq4incwrdst4y6szcu&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -195,7 +195,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/d9kw1lj5bxkax9uqapdik/Stay-Until-the-Sunrise-Mastered-MP3.mp3?rlkey=86xqp27garczvvae3hzjefr6g&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -215,7 +215,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/ly7j3ckfar207g2s0qizi/When-We-Were-Free-Mastered-MP3.mp3?rlkey=eipwfp09qtq615bcys791l5el&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -255,7 +255,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/q21936fhsilxsucqmgq5c/Break-the-Pattern-Mastered-MP3.mp3?rlkey=vpl8pt15ld36cj6pgqpf09l9e&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -275,7 +275,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/qck713fejn6mkdbixgz5b/Echoes-in-the-Dark-Mastered-MP3.mp3?rlkey=c12ew6a676oja0lsg36g5cg9f&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -295,7 +295,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/qa97hk71beb6zxjy5areo/Fading-Lights-Mastered-MP3.mp3?rlkey=o9qwh08d5crxheslrg7yi2dqa&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -315,7 +315,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/muhgoy335ccpuzspq133j/Gravity-Fails-Mastered-MP3.mp3?rlkey=wwrhhkmo51qu7w1p8mt56vyka&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -335,7 +335,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/r9zg94laprnvo8uzb01nc/Higher-Than-Air-Mastered-MP3.mp3?rlkey=pv2ggrzv261n6gj66ekve8lwp&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -355,7 +355,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/an89o7vj65pnz05ek5ta2/Hold-The-Moment-Mastered-MP3.mp3?rlkey=6hgheidqoejmir0kos0k505nm&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -375,7 +375,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/aivr4q6t138zwok7ezxvk/No-Way-Back-Version-1-Mastered-MP3.mp3?rlkey=m8d3svto6bc3bvby544xsrdb9&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -395,7 +395,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/4ouoq7wvizjze81jm0r9x/Pressure-Lines-Mastered-MP3.mp3?rlkey=nu40ipzllzv6o5h9ma5lfb1ej&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -415,7 +415,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/pdot621l50m10bl5gbl2z/RUN-THROUGH-FIRE-Mastered-MP3.mp3?rlkey=60g8tw0pmbnehf2v27k7nlgrk&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -429,13 +429,13 @@
     "albumOrder": 22,
     "albumCover": "images/covers/skyline-theory-fade-and-fire-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/skyline-theory-stay-in-the-sound-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/h537vb9szh61ccgenh1g7/Stay-in-the-Sound-Mastered-MP3.mp3?rlkey=enc1qe7jdkkoxnva2a26hx7ni&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/h537vb9szh61ccgenh1g7/Stay-in-the-Sound-Mastered-MP3.mp3?rlkey=enc1qe7jdkkoxnva2a26hx7ni&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": []
   },
@@ -469,14 +469,19 @@
     "albumOrder": 24,
     "albumCover": "images/covers/skyline-theory-fade-and-fire-ALBUM-cover.png",
     "type": "album track",
-    "isLatest": false,
+    "isLatest": true,
     "cover": "images/covers/skyline-theory-we-dont-come-down-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/h5svn3mi4a63930w9l7ui/We-Don-t-Come-Down-Mastered-MP3.mp3?rlkey=zt4xmckggd78pupouh05pibge&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/h5svn3mi4a63930w9l7ui/We-Don-t-Come-Down-Mastered-MP3.mp3?rlkey=zt4xmckggd78pupouh05pibge&raw=1",
     "videos": [],
     "includeOnRadio": true,
-    "includeOnHomepage": false,
+    "includeOnHomepage": true,
     "explicit": false,
-    "tags": []
+    "tags": [],
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
