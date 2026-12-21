@@ -2,11 +2,11 @@
   "artist": "Skyline Theory",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "Stay in the Sound",
+    "title": "We Don't Come Down",
     "artist": "Skyline Theory",
     "album": "Fade and Fire",
-    "cover": "images/covers/skyline-theory-stay-in-the-sound-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/h537vb9szh61ccgenh1g7/Stay-in-the-Sound-Mastered-MP3.mp3?rlkey=enc1qe7jdkkoxnva2a26hx7ni&raw=1",
+    "cover": "images/covers/skyline-theory-we-dont-come-down-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/h5svn3mi4a63930w9l7ui/We-Don-t-Come-Down-Mastered-MP3.mp3?rlkey=zt4xmckggd78pupouh05pibge&raw=1",
     "videos": []
   },
   "tracks": [
@@ -91,19 +91,19 @@
       "videos": []
     },
     {
-      "title": "When We Were Free",
-      "artist": "Skyline Theory",
-      "album": "Bending Reality",
-      "cover": "images/covers/skyline-theory-when-we-were-free-cover.png",
-      "audioSrc": "https://www.dropbox.com/scl/fi/ly7j3ckfar207g2s0qizi/When-We-Were-Free-Mastered-MP3.mp3?rlkey=eipwfp09qtq615bcys791l5el&raw=1",
-      "videos": []
-    },
-    {
       "title": "When the World Goes Quiet",
       "artist": "Skyline Theory",
       "album": "Bending Reality",
       "cover": "images/covers/skyline-theory-when-the-world-goes-quiet-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/xqh31ctegva6e64k0st5y/When-the-World-Goes-Quiet-Mastered-MP3.mp3?rlkey=xebvgptkrfgfxx3fki02hv6od&raw=1",
+      "videos": []
+    },
+    {
+      "title": "When We Were Free",
+      "artist": "Skyline Theory",
+      "album": "Bending Reality",
+      "cover": "images/covers/skyline-theory-when-we-were-free-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/ly7j3ckfar207g2s0qizi/When-We-Were-Free-Mastered-MP3.mp3?rlkey=eipwfp09qtq615bcys791l5el&raw=1",
       "videos": []
     },
     {
